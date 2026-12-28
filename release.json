@@ -1,13 +1,14 @@
 {
- "version": "2026.12.28.5",
- "date": "2026-12-28",
+ "version": "2026.12.29.1",
+ "date": "2026-12-29",
  "mb": 149,
- "bytes": 149946251,
+ "bytes": 149982961,
  "notes": [
-  "Teams: press Team up next to somebody in Camp, and go in together",
-  "Team-mates start side by side, can't hurt each other, and can get each other back up",
-  "See your team in Camp, each with the feral they're bringing"
+  "Catching looks like a proper struggle: your tamer holds the feral down while it fights to get out",
+  "Choose your starter, and every feral takes one place in your party",
+  "The whole map on M, your abilities along the top, and swap one for another when you're full",
+  "Fairer fights: a netted tamer fights to get out first, and ferals leave you be while you catch"
  ],
- "sha256": "b7f1bf61bf4c9d0ec14fcd675182db8c4abbdcb5024a2a1c54dac988600d4660",
- "signature": "BVHsv6mclA4+sM44d4NV21/tG/xzB2VPIj8CnnP1Vuz2A/PLesI8RrgwtT2NapFkuPEgzCm3FGiev0+Ir2vBFQA1AbTLvsCcoedu+pomn3/dhPGFUoctZ9cO34JubmlI2CpAm7YB0cNSBwvcEZBpYmZb2NqLOUVJNQ83oigO2fwR9xTfgKKOYecPnVBPdQKy+ypqazLRFNJLNa8wi5tz0KX5nYKR+i5lBlTUcZBm4b8P/6VXOGPkOgMR1sOo/Kb3bwhZKiiviOzdrHdZAR7B6hQnzw5Ic2gcanAE+BSr/B6gCWHH4JtJAjBfrTKePWxAwuH2YYvMYh2vVD8R8RZHiGRqeq/p61tcEIZFgDUDrCV4tzrx5174xZ1gLccSkdAeSKvlmgAt93WC2qDAdLoozXCiGM0LXFotVrya2qbr6jirnMzQWrmBU5D4VNKpNOfvngrRYGeDLh2153YG3dUhGF5e07KViLHD6fyJ8c3yKmdnZkHSvJs26SjO+ftAGkMx"
+ "sha256": "3df5e56aa85733637b9d313f4072d1f5ba4ef4d59b5d4a1943578a8a16821617",
+ "signature": "n1iYFcEeEiAeW+NWGHIZtC1QPMkikkpd1q4dvp2Bply8Pxjdo+oZZ5eTdb/OHDA0yeR+NFwd2Pd/+D3RpHLg5jWgT6IDbyf4xyPbvHLQh3jPQT+ntVumiCd62T1WoYGmT/nmlx0+IWPVQPk1zUso2xI/qOEelBREBwAms4hE9CLCARnPv5rIVwH25JwKoUzkhXnsgzwouCo2F1yvc+fMpH8HqfYFEuKorhYIWMuvHSZ4kaqZJ/Ndbuv1bMQGgaSLH+qhLju04D8i4PxwGkgjtsdnoRSGiq3Fth6h489AGE9mWVWH3SYoY6MA3UzzfunLSGtaXzuI2ThUOtC8H4cnVEUsDavTORZKuDcffOHPVPWeTtgheAuGgFWvlSkBbcqUydQB/vW7dy92ptHadYEv5tNpRBklwJjzmiBn9mcLNlH/Ene2XYUZ4ByJuGl6cs8GfzEmJ0zEqfQ20CKRnS5I5Ys9lelOuZHQHv8FdwBoJZ0EVkvWkvvbo1H4Bb76BJfl"
 }
