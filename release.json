@@ -1,12 +1,13 @@
 {
- "version": "2026.12.28.3",
+ "version": "2026.12.28.4",
  "date": "2026-12-28",
  "mb": 149,
- "bytes": 149922550,
+ "bytes": 149931907,
  "notes": [
-  "Play with a controller, Xbox or PlayStation: plug it in and press a button",
-  "Controller settings: look speed, aim help and vibration"
+  "The great tree's roots stay hidden until they break out of the ground",
+  "Bots leave the objectives to you, and only help if you've been stuck for a while",
+  "Camp and the Esc menu show which server you're on"
  ],
- "sha256": "379924bab1326e6783248890ffd6747a4f5768d358671eea0e981dbb6073e591",
- "signature": "Oxed2E7dfr433WtDmrmAldgHooWualyfY/6QPWEX/762ITCRqgccd6LDh9Mle2DLxW/M6vFGWyzOMwYz6JcxsEikrlUU//Km9e6kEYYvqZHcl1psKWqOdXLfRH193pr5lUOOwfoNOzMdnxBFn9QSLA1pyPhnW1MA6r3MTLljDm6uKm2rq5m6S72BWlZbFzEHiMN0r8WtlJ3Fltter20Ni7uYJ+3sx9gQTSty1LezG5GOnOIrCNBkQdkh3fjHfr4jlB8EzCto+Qn8OdISwoftEvQY2rWRDw/gvzIwx565nx3gOWlUUXUfaOHps233h5S1CPSuonLxbx2YXLnZ6Orny0T3cO8Q3M/DeEs4Gez7JcFeu5ZOxQmCJeZDmvU+H552Hk2IuJ79D49hBleXZJ+562cdNDWHUovaGNCLr2Mpb0F+UxRnCtUoApfdgg5bFM2ZBl5ujMVTPmupy+/+n/rlKBpuRIYrkWlQv1PFKLhlIwzXrS59gncz78Fyx+uDq547"
+ "sha256": "7c1dd0e23a2d3ac7fad05ab6da134cae161749d384d2deec4061fbc61b94f1cc",
+ "signature": "ZAxMvYvQFLR2L/wo9BBD8JIqjr1n+/e4mK2O2fU1HTllboNDYA3M6yb+gJPkUwU0h0jkC3sEej+V0OSuNqDyV8QGgcOTL8gkaoXTg1RHlArlatBAjAoPLq2SNUBKMwaKzcxvI4QQTn5q/ny7228lZ4pq7Znn7t2MRa47ZCwDWIFQk7lMG4WhOohMKuHwzU73zwLpt0HqQ/CWpO4K6MxkQVxZlam0au2E2UIPizJONhnqttIGZUGt9y5IZxAPlcXdRL1R40fM7cSCHnqPNznS86UzT3pzAN73fkf4mn9uEfJpNnJSwdPgi3Ue8Qb+RdLGK1XrQNCMOsGLy0SRduIj+xPnUCu86iNXdBCcrFYn3c9gCEbJlFOgr11wV65xH4IohnDDKE4+RaxHKdUVjU8LYDPu0ZYV3GoAklGZmxpKTySW1uSyhcKrdgmiC9Ax4gm88tsKvaP7Xe3VIZBKCyK/vh2p2qIEmJT1ig2fy325Y+XedTdx4wqoOjAi7M8vMmLy"
 }
