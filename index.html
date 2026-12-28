@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feral Run</title>
+<meta name="description" content="Catch creatures. Get greedy. Extract or lose it all.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#070d0b">
+<meta property="og:title" content="Feral Run">
+<meta property="og:description" content="Catch creatures. Get greedy. Extract or lose it all.">
+<meta property="og:image" content="https://feralrun.cowza.tech/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: Display; src: url(display.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: Barlow; src: url(barlow-500.woff2) format('woff2'); font-weight: 500; font-display: swap; }
+@font-face { font-family: Barlow; src: url(barlow-700.woff2) format('woff2'); font-weight: 700; font-display: swap; }
+:root { color-scheme: dark; --ink: #070d0b; --bone: #f1ead8; --bone-2: #d3ccb8; --flare: #ff5a36; --flare-hi: #ff7a55; --flare-ink: #2b0c04; }
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100svh; background: var(--ink); color: var(--bone); font: 500 1.0625rem/1.5 Barlow, system-ui, sans-serif; }
+.wilds { position: fixed; inset: 0; background: url(wilds.webp) 60% 50% / cover; }
+.wilds::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(7 13 11 / .93) 0%, rgb(7 13 11 / .84) 30%, rgb(7 13 11 / .3) 54%, transparent 72%); }
+main { position: relative; min-height: 100svh; width: min(100%, 38rem); padding: clamp(1.5rem, 5vw, 4.5rem); display: flex; flex-direction: column; justify-content: center; gap: 1.75rem; }
+h1 { display: flex; align-items: center; gap: 1rem; font: 900 clamp(3.4rem, 10vw, 5.6rem)/.86 Display, 'Arial Narrow', sans-serif; letter-spacing: .005em; text-transform: uppercase; }
+h1 img { width: 1em; height: 1em; }
+h1 b { font-weight: inherit; color: var(--flare); }
+.line { font-size: 1.3rem; line-height: 1.35; }
+.get { display: inline-flex; align-items: center; justify-content: center; min-height: 3.75rem; padding: .5rem 2rem; border-radius: .5rem; background: var(--flare); color: var(--flare-ink); font: 800 1.6rem/1 Display, 'Arial Narrow', sans-serif; letter-spacing: .02em; text-decoration: none; transition: background .15s; }
+.get:hover { background: var(--flare-hi); }
+.get:focus-visible, summary:focus-visible { outline: 3px solid var(--bone); outline-offset: 3px; }
+.about { margin-top: .65rem; color: var(--bone-2); }
+h2 { font-size: 1.0625rem; font-weight: 700; margin-bottom: .35rem; }
+ul, ol { padding-left: 1.2rem; }
+li + li { margin-top: .2rem; }
+li::marker { color: var(--flare); }
+[hidden] { display: none; }
+@media (max-width: 46rem) {
+  .wilds { background-image: url(wilds-tall.webp); background-position: 50% 0; }
+  .wilds::after { background: linear-gradient(180deg, rgb(7 13 11 / .55), rgb(7 13 11 / .9) 45%); }
+  .get { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .get { transition: none; } }
+</style>
+</head>
+<body>
+<div class="wilds" aria-hidden="true"></div>
+<main>
+  <h1><img src="mark.svg" alt=""><span>Feral <b>Run</b></span></h1>
+  <p class="line">Catch creatures. Get greedy.<br>Extract or lose it all.</p>
+  <div>
+    <a class="get" href="https://github.com/cowza/feral-run-download/releases/latest/download/FeralRun.zip">Download for Windows</a>
+    <p class="about" id="about">Windows 10 or 11, 64-bit</p>
+  </div>
+  <section>
+    <h2>First time</h2>
+    <ol>
+      <li>Unzip it and open FeralRun.exe.</li>
+      <li>Windows will say it doesn't know who made it. Choose More info, then Run anyway.</li>
+      <li>Pick a name and a PIN, and you're in.</li>
+    </ol>
+  </section>
+  <section id="news" hidden>
+    <h2>New in this version</h2>
+    <ul id="notes"></ul>
+  </section>
+</main>
+<script>
+fetch('release.json', { cache: 'no-cache' }).then((r) => r.json()).then((r) => {
+  const day = new Date(r.date + 'T12:00:00').toLocaleDateString(undefined, { day: 'numeric', month: 'long' });
+  document.getElementById('about').textContent = `Version ${r.version}, ${day} (${r.mb} MB)`;
+  for (const note of r.notes) document.getElementById('notes').append(Object.assign(document.createElement('li'), { textContent: note }));
+  document.getElementById('news').hidden = !r.notes.length;
+}).catch(() => {});
+</script>
+</body>
+</html>
