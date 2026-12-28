@@ -1,15 +1,12 @@
 {
- "version": "2026.12.28.2",
+ "version": "2026.12.28.3",
  "date": "2026-12-28",
  "mb": 149,
- "bytes": 149884571,
+ "bytes": 149922550,
  "notes": [
-  "The Wilds have no clock: follow the roots, wake the three hearts, face the Alpha, then run",
-  "Rope bridges from the watchtower to the tree houses",
-  "Climb the watchtower's ladder",
-  "Doors swing away from you",
-  "The game now updates itself"
+  "Play with a controller, Xbox or PlayStation: plug it in and press a button",
+  "Controller settings: look speed, aim help and vibration"
  ],
- "sha256": "9d3015e10c7d5d8add6cf78bfeeb9d8a43da27d4adcb3949ed8a2f3bb057ceac",
- "signature": "nqzWOOcaOvwu3mzi1KaMjWnnzOja5g+4OWyOl/jrzOID0r04CI5/bgpNYGHgLNVigUOcD8WvmdnZl68qzd/egTafLou5OTQGk9wZsAVU1ikDRTALg5SWAsFCDqdSFIgu1eyEprGnD9MvCB3nIR6vis1HXlRJ5fbQL+lo/z+3bAcPoSSyvoW5z/Qr+MZklmTvsiDny4cvgpjlYVK84PnwtxGZF/uvxST3dnPhPnquQx8/QXh1PVe5Wzgfn5Tsl9BHV7OUiio3Bg7H3g/yAo4NCh8Z2FiP8UmR/6HnF0FA7sERgBf6PASiLLuGYuI03097IiCU1SVJ+vSusgyNLnvjW5fffuKOKmd8bzp7jg3/oj6hHG8vSDsSBwYVoh2jydlpVKlgdCvBTnQwCoGhH7K6q5Nd46EpMu+1XJ3xwMSPrsKb7qbc7mj+jVrqGud9vndBb++Cdq89asb6RGdgild8TC58xSVhVN4y9kn9SanP1P0BSlaMoacyY2z6PczQIT+9"
+ "sha256": "379924bab1326e6783248890ffd6747a4f5768d358671eea0e981dbb6073e591",
+ "signature": "Oxed2E7dfr433WtDmrmAldgHooWualyfY/6QPWEX/762ITCRqgccd6LDh9Mle2DLxW/M6vFGWyzOMwYz6JcxsEikrlUU//Km9e6kEYYvqZHcl1psKWqOdXLfRH193pr5lUOOwfoNOzMdnxBFn9QSLA1pyPhnW1MA6r3MTLljDm6uKm2rq5m6S72BWlZbFzEHiMN0r8WtlJ3Fltter20Ni7uYJ+3sx9gQTSty1LezG5GOnOIrCNBkQdkh3fjHfr4jlB8EzCto+Qn8OdISwoftEvQY2rWRDw/gvzIwx565nx3gOWlUUXUfaOHps233h5S1CPSuonLxbx2YXLnZ6Orny0T3cO8Q3M/DeEs4Gez7JcFeu5ZOxQmCJeZDmvU+H552Hk2IuJ79D49hBleXZJ+562cdNDWHUovaGNCLr2Mpb0F+UxRnCtUoApfdgg5bFM2ZBl5ujMVTPmupy+/+n/rlKBpuRIYrkWlQv1PFKLhlIwzXrS59gncz78Fyx+uDq547"
 }
