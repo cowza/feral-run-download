@@ -1,13 +1,12 @@
 {
- "version": "2026.12.29.2",
+ "version": "2026.12.29.3",
  "date": "2026-12-29",
  "mb": 150,
- "bytes": 150007173,
+ "bytes": 150007937,
  "notes": [
-  "New controls: the numbers send ferals out, right click uses a move, and holding it opens a wheel with every feral's moves",
-  "Using a move lines up the next one that's ready, and R switches by hand",
-  "Every move says what it is: Ranged, Melee, Charge, Heal and more"
+  "The Alpha no longer gets its health back when you leave it alone",
+  "Beaten ferals lie knocked out where they fell: net them within 10 seconds, before they vanish"
  ],
- "sha256": "43c4fce44f4aa535f75eb9803dc1539a0b5f4b7a8f40191b518bc1bd3655d152",
- "signature": "nLfoQhqr5aKgnDjPPz+xdd4+xMo8ep5gYIG7bZLi+V1ts7O1hEPxSkdJ0oHR6GSZYaO+O7RevSkSikwMKKJfj7Az6891ISYi3yvs1wyZpYacxkHclG7B2wktm2cyfgACFe/s7aU3hNcHU/Qb4Gso/nc67tHdlx4MtEaWIYWBYhspOQoJlPJ2RYSpIPKZJPNFksgwZi81HmnGGR/KyV35eDDcuvuZZo05jxGeQlWwG+MYSRTcAr1j3yd5ql7CcXJgQ4DQvZ7s/H8y+4uW0ANm0krkwbYKUZCYiFYPi9hc86FaEvrC0UdTniMowMG040ECajib6EW8axgC+/uec0ik/j04Iw4tJ2wDaAo1EFzDsSKOb/NQLd3Vu4eyAcLLxs0pX/q3ZcAX3hfjmlQlvYsYMbrUkcuDJeyzn3rlFJyWb6xGgL2O2nM/nZ1BP5e2wda5mcMEd2HdFU+tucxNwholh9MW7uWqCsUVdO2x8WJLOtmmk2Sgc1MBTCaNMNVbcvIF"
+ "sha256": "e2ec0380abc7dac982130d10ade62910337c2f44fb87c56288f7769929ab896c",
+ "signature": "hHE/2UetDQgpPmrcUWjTxkehcoeaJ9DbxPxwqLJc4QTg5UfI4VsOr6g//ZdLD9QPQR4C8D+2hWUztVIAv3UE3iilBNVPtS0LccHHNj9xGsYlMqkFSkLGTAssz+XnXTi4B7Y47jffilf4d08SBl6+H5GZ+ti8EjfwTMEZ+UzPzgAoXJl+DwK/xB0LWE/61YtCUkBaqNep8jP+cqhV1Xa0MuErxc6wWUS5BMnr4EAgD7PUoYvvo4x9tyQMYlPsTsmXOa1DSTRYYsxCmR1Y7eqwLYlUDScy7h2L1VsssHHMMCVcRC4hZayfdOo99jQZc8WQa77UGWWc3+Ljmx/BiAjwySdZ7rrljjEFO0DDQqMj+T5Vdq48pjYXtNsHgzEmb/b3xqEief/csLxyCyKn7VUPPXe5QOr2YqCfg5+OhImYzVRSdHMfs2onEBOSbTPiJz7HdJvc/QiV9W1SY/7rp7cF5QZ5UAf+WHIiTJ514Z9phUii8UTlbxeDAogE5ZL75oEB"
 }
