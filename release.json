@@ -1,12 +1,12 @@
 {
- "version": "2026.12.29.3",
+ "version": "2026.12.29.4",
  "date": "2026-12-29",
  "mb": 150,
- "bytes": 150007937,
+ "bytes": 150031938,
  "notes": [
-  "The Alpha no longer gets its health back when you leave it alone",
-  "Beaten ferals lie knocked out where they fell: net them within 10 seconds, before they vanish"
+  "Drop-off: from 1:30, send one feral home in the middle of a match. Stay close till it leaves, and watch for rivals",
+  "Quick messages for your team: hold B, or down on the d-pad"
  ],
- "sha256": "e2ec0380abc7dac982130d10ade62910337c2f44fb87c56288f7769929ab896c",
- "signature": "hHE/2UetDQgpPmrcUWjTxkehcoeaJ9DbxPxwqLJc4QTg5UfI4VsOr6g//ZdLD9QPQR4C8D+2hWUztVIAv3UE3iilBNVPtS0LccHHNj9xGsYlMqkFSkLGTAssz+XnXTi4B7Y47jffilf4d08SBl6+H5GZ+ti8EjfwTMEZ+UzPzgAoXJl+DwK/xB0LWE/61YtCUkBaqNep8jP+cqhV1Xa0MuErxc6wWUS5BMnr4EAgD7PUoYvvo4x9tyQMYlPsTsmXOa1DSTRYYsxCmR1Y7eqwLYlUDScy7h2L1VsssHHMMCVcRC4hZayfdOo99jQZc8WQa77UGWWc3+Ljmx/BiAjwySdZ7rrljjEFO0DDQqMj+T5Vdq48pjYXtNsHgzEmb/b3xqEief/csLxyCyKn7VUPPXe5QOr2YqCfg5+OhImYzVRSdHMfs2onEBOSbTPiJz7HdJvc/QiV9W1SY/7rp7cF5QZ5UAf+WHIiTJ514Z9phUii8UTlbxeDAogE5ZL75oEB"
+ "sha256": "a6a8beeba1cd95b19a94510a8889101b30591d8de07bb7dd743ea75b74d83b91",
+ "signature": "qpLcacn22fDeI8eqMXv52wfdY2a7mQOOWbA+Zj/jjK00UHtCpRawIlNdLkyHZLdotlfwrcjbe9i8rO0UykpKyC1WTXVlkq/VqYdFjdnkXpZlrML9XMqBfSMzjT353YPIZJaMLXNWw0tNFoszxb3nYtbyZrTRLhUzoqZ8Vwcr6zHgw9sxH/Y9+8KWF7XnL31ejCd6cfRsLDm284NPi8z8Avn8+PbnmMzWGEW4VyOMfKw+bH4kTWf983z1Ay/NrujuMGzyXJj5/ZVSBgsxtwUpoMCYydqoFO2HK/7PaUne8KOia8avthLz2XfzZ0aRsKeKbrYVM/rWNyAN838A4m66AP/FeOBqI9rfY5O7WKgUzT0Yw22NPUkiGlqbUb1a3fMQ9bLBa5wgAo/1A6/rek1DBe0jOtEgVdYcBBSLztNzt3hC8DIkyv3jdzn+Sou2iQQoIQlBDcWkxycFNzHWluwsvQ3q7kud4zJZ03wrJuhdNyBpLZ/FUPTu5yUv5pL/eIGZ"
 }
