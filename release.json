@@ -1,12 +1,16 @@
 {
- "version": "2026.12.29.4",
- "date": "2026-12-29",
+ "version": "2026.12.30.1",
+ "date": "2026-12-30",
  "mb": 150,
- "bytes": 150031938,
+ "bytes": 150038707,
  "notes": [
-  "Drop-off: from 1:30, send one feral home in the middle of a match. Stay close till it leaves, and watch for rivals",
-  "Quick messages for your team: hold B, or down on the d-pad"
+  "Caught in a net? Tap Space (A on a controller) as fast as you can to break out",
+  "A heal button by your health bar: press Q (LB on a controller) with a Tidehopper in your party. More Tidehoppers heal more",
+  "The move wheel has one slice for each kind of move",
+  "Bots leave you alone for 30 seconds after a net",
+  "The ordinary chests are gone, and upgrade cards are on G now",
+  "Fixed: the drop-off balloon could go missing after your first match"
  ],
- "sha256": "a6a8beeba1cd95b19a94510a8889101b30591d8de07bb7dd743ea75b74d83b91",
- "signature": "qpLcacn22fDeI8eqMXv52wfdY2a7mQOOWbA+Zj/jjK00UHtCpRawIlNdLkyHZLdotlfwrcjbe9i8rO0UykpKyC1WTXVlkq/VqYdFjdnkXpZlrML9XMqBfSMzjT353YPIZJaMLXNWw0tNFoszxb3nYtbyZrTRLhUzoqZ8Vwcr6zHgw9sxH/Y9+8KWF7XnL31ejCd6cfRsLDm284NPi8z8Avn8+PbnmMzWGEW4VyOMfKw+bH4kTWf983z1Ay/NrujuMGzyXJj5/ZVSBgsxtwUpoMCYydqoFO2HK/7PaUne8KOia8avthLz2XfzZ0aRsKeKbrYVM/rWNyAN838A4m66AP/FeOBqI9rfY5O7WKgUzT0Yw22NPUkiGlqbUb1a3fMQ9bLBa5wgAo/1A6/rek1DBe0jOtEgVdYcBBSLztNzt3hC8DIkyv3jdzn+Sou2iQQoIQlBDcWkxycFNzHWluwsvQ3q7kud4zJZ03wrJuhdNyBpLZ/FUPTu5yUv5pL/eIGZ"
+ "sha256": "ffcddc93b47fd2f03d8c10e1143968391eb00e02ef7a2ab45ed07bfe5d0fdad5",
+ "signature": "skBlOJc4fhxO1UhlTLHzepJZ79ZgtAjMoxwIvyQgjCWXbXnyM1sGoRawp1LwZPlVGco1FdVtQORer4lumhckS80PMGAh5jdDu8J3zmxUasSeo2/ZXnktCDs9n1NK9teemYVl+Hy1LNWFZF0uUysCr2YgsuLMSg7neiYqIZAptO1eoqZepAE10fwFHUNp9NEu6OJvALX1RCQ5jio1i8Yem8Y82PyEXqW5syOKtObOhxhu5HuUi3h29vFqXWa2GkO3lytaBpYSJL+O/pjDclnxNQ9X0gg5eb233pJpn17mcT+fb1/lGxbAZXgXYdKZYij6JqJZKhDdJ771yroQP55JUxWWzy2kTSmmzuq5gl2QDGmY+0YV4MmIggn/LhqPpZ5g0QYradzeZEh3n4NnDdtie7CKrYUrp/LmMGyf44e8/n6Pvzfczc6GnVwp5ehTiNgp8HqQKCjqFvZ35hlcWrO4BN78/xxUNFOK9DbEEhItmuqxAwz4smK4g64xbjtPpi04"
 }
