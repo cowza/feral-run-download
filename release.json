@@ -1,16 +1,13 @@
 {
- "version": "2026.12.30.1",
- "date": "2026-12-30",
- "mb": 150,
- "bytes": 150038707,
+ "version": "2026.12.31.1",
+ "date": "2026-12-31",
+ "mb": 168,
+ "bytes": 168855212,
  "notes": [
-  "Caught in a net? Tap Space (A on a controller) as fast as you can to break out",
-  "A heal button by your health bar: press Q (LB on a controller) with a Tidehopper in your party. More Tidehoppers heal more",
-  "The move wheel has one slice for each kind of move",
-  "Bots leave you alone for 30 seconds after a net",
-  "The ordinary chests are gone, and upgrade cards are on G now",
-  "Fixed: the drop-off balloon could go missing after your first match"
+  "Two new snow maps to try, both still test maps: the Frozen Toy Village and the Frozen Toy Workshop",
+  "Light the stoves, wake Sleighrex the giant snowman T-Rex, then snowboard down to Santa's sleigh",
+  "Quicker, snappier movement on every map"
  ],
- "sha256": "ffcddc93b47fd2f03d8c10e1143968391eb00e02ef7a2ab45ed07bfe5d0fdad5",
- "signature": "skBlOJc4fhxO1UhlTLHzepJZ79ZgtAjMoxwIvyQgjCWXbXnyM1sGoRawp1LwZPlVGco1FdVtQORer4lumhckS80PMGAh5jdDu8J3zmxUasSeo2/ZXnktCDs9n1NK9teemYVl+Hy1LNWFZF0uUysCr2YgsuLMSg7neiYqIZAptO1eoqZepAE10fwFHUNp9NEu6OJvALX1RCQ5jio1i8Yem8Y82PyEXqW5syOKtObOhxhu5HuUi3h29vFqXWa2GkO3lytaBpYSJL+O/pjDclnxNQ9X0gg5eb233pJpn17mcT+fb1/lGxbAZXgXYdKZYij6JqJZKhDdJ771yroQP55JUxWWzy2kTSmmzuq5gl2QDGmY+0YV4MmIggn/LhqPpZ5g0QYradzeZEh3n4NnDdtie7CKrYUrp/LmMGyf44e8/n6Pvzfczc6GnVwp5ehTiNgp8HqQKCjqFvZ35hlcWrO4BN78/xxUNFOK9DbEEhItmuqxAwz4smK4g64xbjtPpi04"
+ "sha256": "2a48ba0923e7dc786f9d9fcfa120843a8133639d5024b8f3e60b5ab270a9a24a",
+ "signature": "0mJG0gufNn37/dYRUXGKkQRjEz0PSC9QPW9xO7nvVKkQgpEoXZ5lQkcTZ6m3OL3ftMMxDchRtuIhflsimm0yzYvrt4YxpXHBHO9yE/FDetnSXmM+rs/mrjYeYIWl7XlbU5Nw+FwH/Rupne9pBwwLHnN2yDTeIMZ/e1kfn18uzLj6WieLnAT6YmY/ybmavXTZSOYqu5DngOLZCItnRPqRU358FnFr89dYWEhP39rNBFh+L89d7DAPH2m8ZHm84RN9hLILULTYXX9bhtCpLhvpwxssE6VzIGCu60W7f0j3gN52HuaaALL9MQ6S0EHgiwN7sBPm6r3icGz8ENtXwqVBUYHCXmLRD1OsiHyF+8d51a5VW4TK7DU9MCWMt1XL+pgXIPayeHCWLsyRT0m5RuXYDIWwgvWcUJXrIo/9Vm7qBlJrUtTSHbQm1UTym1pFMMR17d6R4y//cKnRR6OOKEGMWISylwEli/zVMqvQSjvhAlcqvK0PCA/qFE2yUiMNvHar"
 }
