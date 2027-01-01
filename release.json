@@ -1,13 +1,15 @@
 {
- "version": "2026.12.31.1",
- "date": "2026-12-31",
+ "version": "2027.01.01.1",
+ "date": "2027-01-01",
  "mb": 168,
- "bytes": 168855212,
+ "bytes": 168874879,
  "notes": [
-  "Two new snow maps to try, both still test maps: the Frozen Toy Village and the Frozen Toy Workshop",
-  "Light the stoves, wake Sleighrex the giant snowman T-Rex, then snowboard down to Santa's sleigh",
-  "Quicker, snappier movement on every map"
+  "Out of time on the snow maps' slide? It falls apart under you, and you can still make it to the sleigh. Not on the slide yet, and you're out",
+  "Pick up a coal and arrows on the ground show you the way to a stove. When it's time to go they lead to the slide, with a sign over the way out",
+  "Fixed: netting Sleighrex once he's down works every time, from any side, worn out or not",
+  "Fixed: bots no longer get stuck in doorways",
+  "Tamer weapons are out of the game for now"
  ],
- "sha256": "2a48ba0923e7dc786f9d9fcfa120843a8133639d5024b8f3e60b5ab270a9a24a",
- "signature": "0mJG0gufNn37/dYRUXGKkQRjEz0PSC9QPW9xO7nvVKkQgpEoXZ5lQkcTZ6m3OL3ftMMxDchRtuIhflsimm0yzYvrt4YxpXHBHO9yE/FDetnSXmM+rs/mrjYeYIWl7XlbU5Nw+FwH/Rupne9pBwwLHnN2yDTeIMZ/e1kfn18uzLj6WieLnAT6YmY/ybmavXTZSOYqu5DngOLZCItnRPqRU358FnFr89dYWEhP39rNBFh+L89d7DAPH2m8ZHm84RN9hLILULTYXX9bhtCpLhvpwxssE6VzIGCu60W7f0j3gN52HuaaALL9MQ6S0EHgiwN7sBPm6r3icGz8ENtXwqVBUYHCXmLRD1OsiHyF+8d51a5VW4TK7DU9MCWMt1XL+pgXIPayeHCWLsyRT0m5RuXYDIWwgvWcUJXrIo/9Vm7qBlJrUtTSHbQm1UTym1pFMMR17d6R4y//cKnRR6OOKEGMWISylwEli/zVMqvQSjvhAlcqvK0PCA/qFE2yUiMNvHar"
+ "sha256": "13866060f73624ff2d8da2c57c4f4fcaa0868dfba9d6c4002800562e17e787c7",
+ "signature": "Mq7I33MZHIGVeNi9y9Wr4FcqHWJ1MJGbpWaibY0da3ezhMt3RiYBTPvcUdsclC5MOw6GEkCPjH/xt5fd5NyQ5AECyRBY+rQp0LmtWg9fZnodw1jx35KvjiawFARrrJ6leaVo5d+hImP08Tv2BjeTgoVJOOX1yCG7TxNUO36tY4a5ir4KGeqgRvUWsl5AQ4k/3PCObwryzFmQaPeMj/SvLzVO81qYmoM62RUrNTYCa7ppls5t6sBWbWkg2DfFOZo1ay613JwM0Q5YX228vhD/nPcQnNx84ESfuI8fp8WxGTD+89tCTc1KFpsMlspwTdyG5hFvo1V7ldGe34RAaCy9AIhrT/1hgbrfTWfsmq9Zej8M8oGQs1y4K+Vqg3vg1DeDz302xi9gX4N4rOGRGImDvKWz7ir5KaOQHh1vTC2BOhAfYctx+woYkonPgOWS0LGrIiucrwRudCteaAcnn3pjNGVy6rIExmFj9T4FkN3qInCLNHVUxHXXDswa0uW6Alhk"
 }
